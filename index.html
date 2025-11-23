@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Vishnu K — Grade 7 Student</title>
+  <style>
+    :root{--bg:#f7fbff;--card:#ffffff;--accent:#1e88e5;--muted:#555}
+    *{box-sizing:border-box}
+    body{font-family:Inter, system-ui, Arial, sans-serif;margin:0;background:var(--bg);color:#222}
+    header{background:linear-gradient(90deg,var(--accent),#4fb3ff);color:white;padding:28px 16px}
+    .container{max-width:980px;margin:20px auto;padding:0 16px}
+    .hero{display:flex;gap:20px;align-items:center}
+    .avatar{width:140px;height:140px;border-radius:12px;flex-shrink:0;overflow:hidden;background:linear-gradient(135deg,#fff,#eef6ff);display:flex;align-items:center;justify-content:center;border:4px solid rgba(255,255,255,0.15)}
+    .avatar img{width:100%;height:100%;object-fit:cover}
+    h1{margin:0 0 6px;font-size:26px}
+    p.lead{margin:0;color:var(--muted)}
+    nav{margin-top:14px}
+    nav a{color:rgba(255,255,255,0.95);text-decoration:none;margin-right:14px;font-weight:600}
+
+    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:20px}
+    .card{background:var(--card);padding:16px;border-radius:12px;box-shadow:0 6px 18px rgba(30,88,120,0.06)}
+    .card h3{margin:0 0 8px}
+    ul{padding-left:18px;margin:6px 0}
+
+    footer{margin:32px 0 60px;text-align:center;color:var(--muted)}
+
+    /* responsive */
+    @media (max-width:760px){
+      .hero{flex-direction:column;align-items:flex-start}
+      .grid{grid-template-columns:1fr}
+      .avatar{width:120px;height:120px}
+    }
+
+    /* little button style for contact */
+    .btn{display:inline-block;padding:8px 12px;border-radius:8px;background:var(--accent);color:white;text-decoration:none;font-weight:600}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="hero">
+        <div class="avatar">
+          <!-- Replace the image source with your photo: src="photo.jpg" -->
+          <img src="VISHNU.JPG" alt="Vishnu K">
+        </div>
+        <div>
+          <h1>Vishnu K</h1>
+          <p class="lead">Grade 7 student — S.V.V CBSE</p>
+          <nav>
+            <a href="#about">About</a>
+            <a href="#subjects">Subjects</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="about" class="card">
+      <h3>About Me</h3>
+      <p>Hi — I'm <strong>Vishnu K</strong>, a Grade 7 student studying at <strong>S.V.V CBSE</strong>. I love learning new things at school, especially math and science. I enjoy participating in school activities, drawing, and playing THROW BALL with friends.</p>
+    </section>
+
+    <div class="grid">
+      <section id="subjects" class="card">
+        <h3>My Subjects</h3>
+        <ul>
+          <li>Mathematics</li>
+          <li>Science</li>
+          <li>English</li>
+          <li>Social Science</li>
+          <li>Second Language</li>
+        </ul>
+        <p>Favourite subject: <strong>Mathematics</strong></p>
+      </section>
+
+      <section id="projects" class="card">
+        <h3>Projects & Activities</h3>
+        <ul>
+          <li>Class science fair project on "Clean Water"</li>
+          <li>Member of the school debate team</li>
+          <li>Participated in art & drawing competitions</li>
+        </ul>
+        <p>Want to add a project? Edit this section in the HTML file.</p>
+      </section>
+    </div>
+
+    <section id="contact" class="card" style="margin-top:18px">
+      <h3>Contact</h3>
+      <p>If someone (like your parents or teacher) wants to contact you, they can use one of these options:</p>
+      <ul>
+        <li>Email: <em>yourname@example.com</em> (replace with your email)</li>
+        <li>School: S.V.V CBSE (ask your teacher to share school contact details)</li>
+      </ul>
+      <p><a class="btn" href="mailto:yourname@example.com">Send Email</a></p>
+    </section>
+
+    <footer>
+      <p>Made with ❤️ by Vishnu K — Grade 7, S.V.V CBSE</p>
+    </footer>
+  </main>
+</body>
+</html>
